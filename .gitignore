@@ -1,0 +1,12 @@
+node_modules/
+.env
+# Certificado y clave privada: se generan en cada equipo, nunca se suben
+*.pem
+*.key
+*.crt
+evidencias/
+entregables/
+*.zip
+*.pdf
+.DS_Store
+Thumbs.db

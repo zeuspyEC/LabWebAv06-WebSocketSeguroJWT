@@ -1,0 +1,19 @@
+{
+  "name": "labwebav-websocketchatsegurojwt",
+  "version": "1.0.0",
+  "description": "Servidor HTTPS/WSS con autenticación JWT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "Erick Costa",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "ws": "^8.23.0"
+  }
+}

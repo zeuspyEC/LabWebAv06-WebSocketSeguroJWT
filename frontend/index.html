@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPN FIS Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="chat">
+        <header class="encabezado">
+            <h1>EPN FIS Chat</h1>
+            <span id="connectionStatus" class="status-disconnected">Estado: Desconectado</span>
+        </header>
+
+        <div class="column" id="loginForm">
+            <form class="auth-form" id="authForm">
+                <input type="text" id="username" placeholder="Usuario" autocomplete="username">
+                <input type="password" id="password" placeholder="Contraseña" autocomplete="current-password">
+                <input type="submit" id="login" value="Login">
+            </form>
+            <p id="sessionInfo"></p>
+            <span id="errorMessage" role="alert"></span>
+            <hr>
+            <form class="message-form" id="messageForm">
+                <label for="messageContent">Mensaje:</label>
+                <textarea id="messageContent" maxlength="500" placeholder="Escriba su mensaje (Ctrl+Enter para enviar)"></textarea>
+                <input type="submit" id="send" value="Enviar">
+            </form>
+        </div>
+        <hr>
+        <div class="column" id="messages" aria-live="polite"></div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

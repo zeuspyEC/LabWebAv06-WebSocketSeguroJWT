@@ -1,0 +1,17 @@
+{
+  // Run and Debug (F5): levanta el backend con el depurador de Node.js de VS Code.
+  // Los puntos de quiebre en backend/index.js (por ejemplo, dentro de verifyClient)
+  // se detienen cuando un cliente abre el WebSocket seguro.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Backend (Node.js)",
+      "program": "${workspaceFolder}/backend/index.js",
+      "cwd": "${workspaceFolder}/backend",
+      "skipFiles": ["<node_internals>/**"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

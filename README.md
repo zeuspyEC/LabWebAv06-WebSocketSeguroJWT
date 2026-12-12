@@ -51,3 +51,7 @@ cada equipo con el paso 1.
 | URLs fijas `https://localhost:5000` | Rutas relativas y `location.host` | Funciona aunque cambie el puerto o el equipo |
 | `/userInfo?token=` | Cabecera `Authorization: Bearer` | Forma estándar de enviar un token a una API |
 | `for (i = 0; ...)` sin declarar | `Array.find` | La variable `i` era global implícita |
+
+## Licencia
+
+[MIT](LICENSE) © 2026 zeuspyEC. Trabajo individual de la asignatura Aplicaciones Web Avanzadas (EPN): el código propio es MIT. Las dependencias de npm (`express`, `ws`, `jsonwebtoken`) conservan sus licencias. Las guías del curso son del docente y no están en el repositorio.
